@@ -1,0 +1,29 @@
+name: Evaluate
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          curl -fsSL https://ollama.com/install.sh | sh
+          curl -s localhost:11434 || (nohup ollama serve > /tmp/ollama.log 2>&1 &)
+          sleep 10
+          for m in $(python -c "import config as C; print(C.MODEL, C.EMBED_MODEL)"); do ollama pull $m; done
+      - name: Run both tests
+        run: |
+          python run_all.py
+          cat RESULTS.md >> $GITHUB_STEP_SUMMARY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results
+          path: |
+            RESULTS.md
+            results_before.csv
+            results_after.csv

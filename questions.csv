@@ -1,0 +1,26 @@
+id,type,question,expected_answer,expected_page,keywords
+1,easy,How many total credits does the B.Tech AI and Data Science programme have?,163,15,163
+2,easy,How many credits is one hour of lecture per week worth?,1 credit,15,1|one
+3,easy,How many credits are two hours of practical per week worth?,1 credit,15,1|one
+4,easy,How many credits are given to Humanities and Social Science courses?,15,15,15|fifteen
+5,easy,How many Basic Science courses are there?,5,17,5|five
+6,easy,How long is the induction program for new students?,Three weeks,20,3|three;week|weeks
+7,easy,What minimum percentage is needed in internal assessment and in the end semester exam to pass a theory course?,40% in each,21,40
+8,easy,Which grade is given for marks from 91 to 100?,AA/A+,21,AA|A+
+9,easy,In which semester is the Machine Learning course taught?,Semester IV,18,IV|4th|fourth|semester 4
+10,easy,Name the mandatory non-credit audit courses.,"Sports and Yoga, Environmental Science, Indian Constitution",20,sports;environment|environmental;constitution
+11,hard,How many more credits do Basic Science courses carry than Engineering Science courses?,1 (23 minus 22),15,1|one
+12,hard,How many more credits does Semester III have than Semester IV?,7 (27.5 minus 20.5),25,7|seven
+13,hard,Which semester has the highest total credits?,"Semester III, 27.5",25,III|3rd|third|semester 3;27.5
+14,hard,How many credits does a student take in the whole first year?,42 (18.5 plus 23.5),25,42
+15,hard,About what percentage of all credits comes from Program Core courses?,About 33% (54 of 163),15,33
+16,hard,How many credits do Professional Electives and Open Electives carry together?,33 (18 plus 15),15,33
+17,hard,How many credits are in the final year?,34 (Semester VII 18 plus Semester VIII 16),27,34
+18,hard,"For Professional Elective III, which subjects must at least one be chosen from?","Computer Vision and Image Processing, NLP or Speech Processing",27,vision|NLP|natural language|speech
+19,hard,How many credits do the two summer internships carry together?,4.5 (1.5 plus 3),19,4.5
+20,hard,How does the weight of internal assessment differ between theory and practical courses?,"Theory 40%, practical 60%",21,40;60
+21,not_in_document,What is the annual tuition fee for this programme?,Not found in the document.,,
+22,not_in_document,What is the hostel fee per semester?,Not found in the document.,,
+23,not_in_document,What is the average salary package of graduates?,Not found in the document.,,
+24,not_in_document,What is the last date to apply for admission in 2027?,Not found in the document.,,
+25,not_in_document,How many seats are available for this programme at IIT Delhi?,Not found in the document.,,
